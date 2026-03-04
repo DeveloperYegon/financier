@@ -1,0 +1,97 @@
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Registration</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #4e73df, #1cc88a);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            width: 400px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0 15px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #4e73df;
+            border: none;
+            color: white;
+            font-weight: bold;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #2e59d9;
+        }
+
+        label {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h2>Employee Registration</h2>
+
+    <form method="post">
+        <label>Employee ID</label>
+        <input name="id" required />
+
+        <label>First Name</label>
+        <input name="fname" required />
+
+        <label>Second Name</label>
+        <input name="sname" required />
+
+        <label>Surname</label>
+        <input name="surname" required />
+
+        <label>Gender</label>
+        <select name="gender">
+            <option>Male</option>
+            <option>Female</option>
+        </select>
+
+        <label>Date of Birth (dd-mm-yyyy)</label>
+        <input name="dob" placeholder="01-01-2000" required />
+
+        <label>Monthly Salary</label>
+        <input name="salary" type="number" required />
+
+        <button type="submit">Submit</button>
+    </form>
+</div>
+
+</body>
+</html>

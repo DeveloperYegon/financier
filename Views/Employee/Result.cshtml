@@ -1,0 +1,79 @@
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Details</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #1cc88a, #4e73df);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .result-card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            width: 450px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .info {
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+
+        .pension {
+            background: #f8f9fc;
+            padding: 10px;
+            border-radius: 5px;
+            font-weight: bold;
+            color: #e74a3b;
+        }
+
+        a {
+            display: block;
+            margin-top: 20px;
+            text-align: center;
+            text-decoration: none;
+            background: #4e73df;
+            color: white;
+            padding: 8px;
+            border-radius: 5px;
+        }
+
+        a:hover {
+            background: #2e59d9;
+        }
+    </style>
+</head>
+<body>
+
+<div class="result-card">
+    <h2>Employee Details</h2>
+
+    <div class="info">
+        <pre>@ViewBag.EmployeeInfo</pre>
+    </div>
+
+    <div class="pension">
+        Pension Contribution (5%): @ViewBag.Pension
+    </div>
+
+    <a href="/Employee/Create">Register Another Employee</a>
+</div>
+
+</body>
+</html>
